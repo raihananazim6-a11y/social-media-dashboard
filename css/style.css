@@ -1,0 +1,143 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: #f4f6f9;
+    color:#333;
+
+}
+.navbar{
+    background-color: #1e293b;
+    color:white;
+    padding:1rem 2rem;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:1rem;
+}
+.nav-tabs{
+    display:flex;
+    gap:0.5rem;
+}
+.tab-btn{
+    background:#334155;
+    color:white;
+    border:none;
+    padding:0.6rem 1rem;
+    border-radius:6px;
+     cursor:pointer;
+
+
+}
+.tab-btn.active{
+    background: #2563eb;
+}
+.container{
+    max-width:1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+
+}
+.filter-bar{
+    display:flex;
+    gap:0.8rem;
+    margin-bottom:1.5rem;
+    flex-wrap:wrap;
+
+}
+.filter-bar input, 
+.filter-bar select{
+    padding:0.6rem;
+    border:1px solid #cbd5e1;
+    border-radius: 6px;
+    flex: 1;
+    min-width: 200px;
+}
+.btn-primary{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:0.5rem 1rem;
+    border-radius: 6px;
+    cursor:pointer;
+    margin-top:0.8rem;
+
+}
+.btn-secondary{
+    background: #64748b;
+    color:white;
+    border:none;
+    padding:0.6rem 1rem;
+    border-radius:6px;
+    cursor:pointer;
+}
+.cards-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap:1.2rem;
+}
+.card {
+    background:white;
+    padding:1.2rem;
+    border-radius:8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+.card h3{
+    margin:0.5rem 0;
+    font-size: 1.1rem;
+}
+.hidden{
+    display:none !important;
+}
+.status-box{
+    padding:1rem;
+    background: #e0f2fe;
+    color:#0369a1;
+    border-radius:6px;
+    margin-bottom: 1rem;
+    text-align:center;
+}
+.todo-stats{
+    display:flex;
+    gap:1.5rem;
+    background:white;
+    padding:1rem;
+    border-radius:8px;
+    margin-bottom:1rem;
+}
+.todo-item{
+    background:white;
+    padding:0.9rem 1.2rem;
+    border-radius:8px;
+    margin-bottom: 0.6rem;
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+
+}
+.badge-done{
+    background:#dcfce7;
+    color:#166534;
+    padding:0.3rem 0.7rem;
+    border-radius:12px;
+    font-size:0.85rem;
+}
+.badge-pending{
+    background:#fef9c3;
+    color:#854d0e;
+    padding:0.3rem 0.7rem;
+    border-radius:12px;
+    font-size:0.85rem;
+}
+.comment-card{
+    background:white;
+    padding:1rem;
+    border-left:4px solid #2563eb;
+    border-radius:6px;
+    margin-bottom:0.8rem;
+}
